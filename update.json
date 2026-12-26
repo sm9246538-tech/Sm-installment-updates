@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "2.4.0",
-  "releaseNotes": "Digital passbook layout, charts, payment schedule, and receipt cards.",
-  "downloadUrl": "https://github.com/sm9246538-tech/Sm-installment-updates/releases/download/V2.4.0/SM.INSTALLMENT.V2.4.0.apk",
+  "versionCode": 7,
+  "versionName": "2.5.0",
+  "releaseNotes": "Added App Preferences (custom Business / Shop Title, Currency Symbol, and Light/Dark Display Theme) and built-in GitHub automatic update checking.",
+  "downloadUrl": "https://github.com/sm9246538-tech/Sm-installment-updates/releases/download/V2.5.0/SM.INSTALLMENT.V2.5.0.apk",
   "forceUpdate": false
 }
