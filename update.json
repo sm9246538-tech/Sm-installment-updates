@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "2.6.0",
-  "releaseNotes": "New top-right 3-dots Settings menu, locked Shop Name with Developer Password, Shopkeeper Payment Edit Key, and clean Check for Updates button.",
-  "downloadUrl": "https://github.com/sm9246538-tech/Sm-installment-updates/releases/download/v2.6.0/sm.v2.6.0.apk",
+  "versionCode": 9,
+  "versionName": "2.7.0",
+  "releaseNotes": "Bug fixes: SM Installment Report logo & title always stay visible above your custom shop name, removed Disable/Clear button on Payment Edit Key (changing key or PIN now requires the current password/PIN), dark mode contrast fixes, stricter date/number checks, and faster update checks.",
+  "downloadUrl": "https://github.com/sm9246538-tech/Sm-installment-updates/releases/download/v2.7.0/sm.v2.7.0.apk",
   "forceUpdate": false
 }
