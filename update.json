@@ -1,7 +1,7 @@
 {
   "versionCode": 8,
   "versionName": "2.6.0",
-  "releaseNotes": "Added App Preferences (custom Business / Shop Title, Currency Symbol, and Light/Dark Display Theme) and built-in GitHub automatic update checking.",
-  "downloadUrl": "https://github.com/sm9246538-tech/Sm-installment-updates/releases/download/v2.5.0/sm.installment.v2.6.0.apk",
+  "releaseNotes": "New top-right 3-dots Settings menu, locked Shop Name with Developer Password, Shopkeeper Payment Edit Key, and clean Check for Updates button.",
+  "downloadUrl": "https://github.com/sm9246538-tech/Sm-installment-updates/releases/download/v2.6.0/sm.v2.6.0.apk",
   "forceUpdate": false
 }
